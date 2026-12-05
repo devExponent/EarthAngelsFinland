@@ -62,8 +62,7 @@ const EVENT_2027 = [
     date: "2027-02-18",
     time: "14:00 - 19:00",
     location: LIBRARY_STUDIO,
-    description:
-      "Come share what's on your mind. An open discussion."
+    description: "Come share what's on your mind. An open discussion.",
     type: "workshop",
   },
   {
