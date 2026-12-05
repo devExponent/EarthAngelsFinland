@@ -63,7 +63,7 @@ const EVENT_2027 = [
     time: "14:00 - 19:00",
     location: LIBRARY_STUDIO,
     description:
-      "Come share what's on your mind. An open discussion led by lecturer Mr. Esa Silander.",
+      "Come share what's on your mind. An open discussion."
     type: "workshop",
   },
   {
