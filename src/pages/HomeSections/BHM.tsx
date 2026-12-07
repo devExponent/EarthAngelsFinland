@@ -1,4 +1,5 @@
 import { NavLink } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 import {
   AcademicCapIcon,
   ChartBarIcon,
@@ -20,12 +21,14 @@ const VOLUNTEER_FORM_URL =
   "https://docs.google.com/forms/d/1HJtXETgfSnuBKqaeVjC7-RcCtuLnGmU8Ve5B12qJVS4/viewform";
 
 const PILLARS = [
-  { label: "Community Well-Being", Icon: UserGroupIcon },
-  { label: "Education and Awareness", Icon: AcademicCapIcon },
-  { label: "Annual Cultural Productions", Icon: ChartBarIcon },
-];
+  { labelKey: "bhm.pillars.wellBeing", Icon: UserGroupIcon },
+  { labelKey: "bhm.pillars.education", Icon: AcademicCapIcon },
+  { labelKey: "bhm.pillars.productions", Icon: ChartBarIcon },
+] as const;
 
 const BHM = () => {
+  const { t } = useTranslation();
+
   return (
     <main className="bg-[#F1EDE4]">
       {/* Section 1: Hero */}
@@ -35,25 +38,21 @@ const BHM = () => {
           {/* Text Section */}
           <div className="flex flex-col justify-center gap-4 px-6 py-10 md:px-12 lg:px-12 xl:px-16 lg:py-8 bg-[#2B3835]">
             <h1 className="text-3xl md:text-4xl xl:text-5xl font-extrabold uppercase leading-tight text-[#F4F1EA]">
-              Say It Loud: Black History Month 2027{" "}
+              {t("bhm.hero.title")}{" "}
               <span className="text-[#C9A55C] normal-case">
-                - Echoes and Rhythms
+                {t("bhm.hero.theme")}
               </span>
             </h1>
 
             <div className="flex flex-col gap-2 text-[#F4F1EA]">
               <p className="text-base md:text-lg font-semibold">
-                Celebrating Men in Turku across seven cultural backgrounds
+                {t("bhm.hero.subtitle")}
               </p>
 
-              <p className="text-sm md:text-base">
-                Opening Programme: FEBRUARY 01-28, 2027 at Turku Main Library
-                (Linnankatu 2, Turku, Finland)
-              </p>
+              <p className="text-sm md:text-base">{t("bhm.hero.opening")}</p>
 
               <p className="text-xs md:text-sm text-[#F4F1EA]/80">
-                Opening Day: FEBRUARY 06, 2027 • Final Exhibition: FEBRUARY 27,
-                2027
+                {t("bhm.hero.dates")}
               </p>
             </div>
 
@@ -62,7 +61,7 @@ const BHM = () => {
                 to="/events"
                 className="inline-flex items-center justify-center rounded-lg bg-[#C9A55C] px-6 py-3 text-sm md:text-base font-semibold text-[#1F2927] transition hover:bg-white"
               >
-                Explore February Programme
+                {t("bhm.hero.cta")}
               </NavLink>
             </div>
           </div>
@@ -70,7 +69,7 @@ const BHM = () => {
           <div className="relative h-[400px] lg:h-full overflow-hidden flex items-center justify-center">
             <img
               src={SayTheirNamesMen}
-              alt="Illustration of men from seven cultural backgrounds in Turku"
+              alt={t("bhm.hero.imageAlt")}
               className="block h-full w-full object-contain object-center"
             />
 
@@ -85,22 +84,21 @@ const BHM = () => {
       <section className="px-4 py-12 md:py-16">
         <div className="w-10/12 lg:w-9/12 mx-auto text-center">
           <h2 className="text-2xl md:text-3xl font-extrabold uppercase text-[#1F2927]">
-            Our Mission and Three Pillars
+            {t("bhm.pillars.title")}
           </h2>
           <p className="mt-3 text-base md:text-lg text-[#1F2927]/80">
-            Building inclusion, celebrating cultural heritage, and empowering
-            communities across Finland.
+            {t("bhm.pillars.subtitle")}
           </p>
 
           <div className="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
-            {PILLARS.map(({ label, Icon }) => (
+            {PILLARS.map(({ labelKey, Icon }) => (
               <div
-                key={label}
+                key={labelKey}
                 className="flex items-center justify-center gap-3 rounded-lg border border-[#DDD6C8] bg-white px-6 py-6 shadow-sm"
               >
                 <Icon className="h-8 w-8 md:h-9 md:w-9 shrink-0 text-[#2D4F5B]" />
                 <span className="text-xl md:text-2xl font-extrabold text-center text-[#1F2927]">
-                  {label}
+                  {t(labelKey)}
                 </span>
               </div>
             ))}
@@ -112,22 +110,22 @@ const BHM = () => {
       <section className="px-4 pb-12 md:pb-16">
         <div className="w-10/12 lg:w-9/12 mx-auto">
           <h2 className="text-center text-2xl md:text-3xl font-extrabold text-[#1F2927]">
-            Current and Upcoming 2027 Productions
+            {t("bhm.productions.title")}
           </h2>
 
           <div className="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
             <article className="flex h-full flex-col overflow-hidden rounded-xl bg-white shadow-md">
               <img
                 src={NominationBkg}
-                alt="Hands holding the earth, nominate an EarthAngel"
+                alt={t("bhm.productions.nominate.imageAlt")}
                 className="h-64 md:h-80 w-full object-cover"
               />
               <div className="flex flex-1 flex-col items-center gap-2 p-5 text-center">
                 <h3 className="text-xl md:text-2xl font-bold text-[#1F2927]">
-                  Nominate an EarthAngel
+                  {t("bhm.productions.nominate.title")}
                 </h3>
                 <p className="text-base md:text-lg font-semibold text-[#1F2927]">
-                  Deadline: December 15, 2026
+                  {t("bhm.productions.nominate.deadline")}
                 </p>
                 <div className="mt-auto pt-3">
                   <a
@@ -136,7 +134,7 @@ const BHM = () => {
                     rel="noopener noreferrer"
                     className="inline-flex items-center justify-center rounded-lg bg-[#2D4F5B] px-6 py-3 text-base font-semibold text-white transition hover:bg-[#1F3A43]"
                   >
-                    Nominate Now
+                    {t("bhm.productions.nominate.cta")}
                   </a>
                 </div>
               </div>
@@ -145,22 +143,22 @@ const BHM = () => {
             <article className="flex h-full flex-col overflow-hidden rounded-xl bg-white shadow-md">
               <img
                 src={bhmPoster}
-                alt="Say It Loud Black History Month 2027 programme poster"
+                alt={t("bhm.productions.exhibition.imageAlt")}
                 className="h-64 md:h-80 w-full object-cover object-top"
               />
               <div className="flex flex-1 flex-col items-center gap-2 p-5 text-center">
                 <h3 className="text-xl md:text-2xl font-bold text-[#1F2927]">
-                  Exhibition and Feb Programme
+                  {t("bhm.productions.exhibition.title")}
                 </h3>
                 <p className="text-base md:text-lg font-semibold text-[#1F2927]">
-                  Opens FEBRUARY 06, 2027 • Turku Main Library
+                  {t("bhm.productions.exhibition.details")}
                 </p>
                 <div className="mt-auto pt-3">
                   <NavLink
                     to="/events"
                     className="inline-flex items-center justify-center rounded-lg bg-[#2D4F5B] px-6 py-3 text-base font-semibold text-white transition hover:bg-[#1F3A43]"
                   >
-                    View Full Schedule
+                    {t("bhm.productions.exhibition.cta")}
                   </NavLink>
                 </div>
               </div>
@@ -181,14 +179,14 @@ const BHM = () => {
               </div>
               <div className="flex flex-1 flex-col items-center gap-2 p-5 text-center">
                 <h3 className="text-xl md:text-2xl font-bold text-[#1F2927]">
-                  Say It Loud: Black Tie
+                  {t("bhm.productions.blackTie.title")}
                 </h3>
                 <p className="text-base md:text-lg font-semibold text-[#1F2927]">
-                  FEBRUARY 27, 2027 • Taiteen Talo Main Hall (Nunnankatu 4,
-                  20700, Turku, Finland)
+                  {t("bhm.productions.blackTie.details")}
                 </p>
                 <p className="text-base md:text-lg text-[#1F2927]">
-                  Tickets at the Door <br></br>Pre-Order: coming soon
+                  {t("bhm.productions.blackTie.tickets")} <br></br>
+                  {t("bhm.productions.blackTie.preOrder")}
                 </p>
               </div>
             </article>
@@ -203,11 +201,10 @@ const BHM = () => {
             <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:gap-8">
               <div className="lg:max-w-xl">
                 <h2 className="text-xl md:text-2xl font-extrabold uppercase tracking-wide text-[#F4F1EA] text-balance">
-                  Volunteer and Partner with Us
+                  {t("bhm.volunteer.title")}
                 </h2>
                 <p className="mt-2 text-base md:text-lg text-[#F4F1EA]/85">
-                  Express your volunteer spirit for 2027 or partner with us to
-                  support community impact.
+                  {t("bhm.volunteer.body")}
                 </p>
               </div>
 
@@ -217,7 +214,7 @@ const BHM = () => {
                 rel="noopener noreferrer"
                 className="inline-flex shrink-0 items-center justify-center whitespace-nowrap rounded-lg bg-[#C9A55C] px-8 py-4 text-base md:text-lg font-semibold text-[#1F2927] transition hover:bg-white"
               >
-                Volunteer with Us
+                {t("bhm.volunteer.cta")}
               </a>
             </div>
 

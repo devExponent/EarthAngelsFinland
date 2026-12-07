@@ -167,6 +167,57 @@ const resources = {
         subtitle: "The people behind our programs, events, and community work.",
       },
 
+      bhm: {
+        hero: {
+          title: "Say It Loud: Black History Month 2027",
+          theme: "- Echoes and Rhythms",
+          subtitle:
+            "Celebrating Men in Turku across seven cultural backgrounds",
+          opening:
+            "Opening Programme: FEBRUARY 01-28, 2027 at Turku Main Library (Linnankatu 2, Turku, Finland)",
+          dates:
+            "Opening Day: FEBRUARY 06, 2027 • Final Exhibition: FEBRUARY 27, 2027",
+          cta: "Explore February Programme",
+          imageAlt:
+            "Illustration of men from seven cultural backgrounds in Turku",
+        },
+        pillars: {
+          title: "Our Mission and Three Pillars",
+          subtitle:
+            "Building inclusion, celebrating cultural heritage, and empowering communities across Finland.",
+          wellBeing: "Community Well-Being",
+          education: "Education and Awareness",
+          productions: "Annual Cultural Productions",
+        },
+        productions: {
+          title: "Current and Upcoming 2027 Productions",
+          nominate: {
+            imageAlt: "Hands holding the earth, nominate an EarthAngel",
+            title: "Nominate an EarthAngel",
+            deadline: "Deadline: December 15, 2026",
+            cta: "Nominate Now",
+          },
+          exhibition: {
+            imageAlt: "Say It Loud Black History Month 2027 programme poster",
+            title: "Exhibition and Feb Programme",
+            details: "Opens FEBRUARY 06, 2027 • Turku Main Library",
+            cta: "View Full Schedule",
+          },
+          blackTie: {
+            title: "Say It Loud: Black Tie",
+            details:
+              "FEBRUARY 27, 2027 • Taiteen Talo Main Hall (Nunnankatu 4, 20700, Turku, Finland)",
+            tickets: "Tickets at the Door",
+            preOrder: "Pre-Order: coming soon",
+          },
+        },
+        volunteer: {
+          title: "Volunteer and Partner with Us",
+          body: "Express your volunteer spirit for 2027 or partner with us to support community impact.",
+          cta: "Volunteer with Us",
+        },
+      },
+
       footer: {
         meetUs: {
           title: "Meet Us",
@@ -215,7 +266,7 @@ const resources = {
           kicker: "MISSIOMME",
           title:
             "Rakennamme itseluottamusta, osallisuutta ja ymmärrystä koulutuksen ja tapahtumien kautta",
-          body: "Vuonna 2003 Helsingissä perustettu Earth Angels of Finland ry edistää maahanmuuttajien ja syrjäytymisvaarassa olevien yhteisöjen hyvinvointia koulutuksen, näkyvyyden ja kulttuurivaihdon avulla. Järjestö lisää maahanmuuttajien, opiskelijoiden, nuorten sekä kaikenikäisten suomalaisten ja alkuperäiskansojen edustajien tietoisuutta värillisten ihmisten saavutuksista. Tavoitteenamme on tuoda esiin vaiettua historiaa ja näiden ihmisten merkittävää panosta tuleville sukupolville.nnVuosittaisten ohjelmiemme, kuten Say It Loud! -tapahtuman, Black History Month -kuukauden, Juneteenth-juhlan ja International Open Mic Youth Night Competition -kilpailun, lisäksi järjestämme erilaisia näyttelyitä ja työpajoja. Tuomme esiin esi-isiemme ja jälkeläistemme perintöä sekä transatlanttisen orjakaupan vaikutuksia kokeneiden ihmisten historiaa. Näiden saavutusten esiin tuominen vahvistaa syrjäytymisvaarassa olevien yhteisöjen itsetuntoa ja edistää laajempaa hyväksyntää haastamalla virheellisen käsityksen siitä, etteivät nämä yhteisöt olisi edistäneet ihmiskunnan kehitystä.",
+          body: "Vuonna 2003 Helsingissä perustettu Earth Angels of Finland ry edistää maahanmuuttajien ja syrjäytymisvaarassa olevien yhteisöjen hyvinvointia koulutuksen, näkyvyyden ja kulttuurivaihdon avulla. Järjestö lisää maahanmuuttajien, opiskelijoiden, nuorten sekä kaikenikäisten suomalaisten ja alkuperäiskansojen edustajien tietoisuutta värillisten ihmisten saavutuksista. Tavoitteenamme on tuoda esiin vaiettua historiaa ja näiden ihmisten merkittävää panosta tuleville sukupolville.\n\nVuosittaisten ohjelmiemme, kuten Say It Loud! -tapahtuman, Black History Month -kuukauden, Juneteenth-juhlan ja International Open Mic Youth Night Competition -kilpailun, lisäksi järjestämme erilaisia näyttelyitä ja työpajoja. Tuomme esiin esi-isiemme ja jälkeläistemme perintöä sekä transatlanttisen orjakaupan vaikutuksia kokeneiden ihmisten historiaa. Näiden saavutusten esiin tuominen vahvistaa syrjäytymisvaarassa olevien yhteisöjen itsetuntoa ja edistää laajempaa hyväksyntää haastamalla virheellisen käsityksen siitä, etteivät nämä yhteisöt olisi edistäneet ihmiskunnan kehitystä.",
         },
 
         impact: {
@@ -243,7 +294,7 @@ const resources = {
             "Tule mukaan missioon. Opeta, juhlista, voimaannuta. Aloita jo tänään.",
           emailLabel: "Sähköposti:",
           callLabel: "Soita milloin vain:",
-          ctaEvents: "SELAa TAPAHTUMIA",
+          ctaEvents: "SELAA TAPAHTUMIA",
           ctaGetInvolved: "TULE MUKAAN",
         },
       },
@@ -364,6 +415,56 @@ const resources = {
         title: "Tapaa tiimimme",
         subtitle:
           "Ihmiset ohjelmiemme, tapahtumiemme ja yhteisötyömme taustalla.",
+      },
+
+      bhm: {
+        hero: {
+          title: "Say It Loud: Black History Month 2027",
+          theme: "- Kaikuja ja rytmejä",
+          subtitle:
+            "Juhlistamme turkulaisia miehiä seitsemästä eri kulttuuritaustasta",
+          opening:
+            "Avausohjelma: 1.–28.2.2027 Turun pääkirjastossa (Linnankatu 2, Turku, Suomi)",
+          dates: "Avajaispäivä: 6.2.2027 • Päätösnäyttely: 27.2.2027",
+          cta: "Tutustu helmikuun ohjelmaan",
+          imageAlt:
+            "Kuvitus Turussa asuvista miehistä seitsemästä eri kulttuuritaustasta",
+        },
+        pillars: {
+          title: "Missiomme ja kolme tukipilaria",
+          subtitle:
+            "Rakennamme osallisuutta, juhlistamme kulttuuriperintöä ja voimaannutamme yhteisöjä kaikkialla Suomessa.",
+          wellBeing: "Yhteisön hyvinvointi",
+          education: "Koulutus ja tietoisuus",
+          productions: "Vuosittaiset kulttuurituotannot",
+        },
+        productions: {
+          title: "Vuoden 2027 ajankohtaiset ja tulevat tuotannot",
+          nominate: {
+            imageAlt: "Kädet pitelevät maapalloa, ehdota EarthAngelia",
+            title: "Ehdota EarthAngelia",
+            deadline: "Määräaika: 15.12.2026",
+            cta: "Tee ehdotus nyt",
+          },
+          exhibition: {
+            imageAlt: "Say It Loud Black History Month 2027 -ohjelman juliste",
+            title: "Näyttely ja helmikuun ohjelma",
+            details: "Avautuu 6.2.2027 • Turun pääkirjasto",
+            cta: "Katso koko aikataulu",
+          },
+          blackTie: {
+            title: "Say It Loud: Black Tie",
+            details:
+              "27.2.2027 • Taiteen talon pääsali (Nunnankatu 4, 20700 Turku, Suomi)",
+            tickets: "Liput ovelta",
+            preOrder: "Ennakkomyynti: tulossa pian",
+          },
+        },
+        volunteer: {
+          title: "Tule vapaaehtoiseksi tai yhteistyökumppaniksi",
+          body: "Lähde mukaan vapaaehtoiseksi vuonna 2027 tai ryhdy yhteistyökumppaniksemme ja tue yhteisöllistä vaikuttavuutta.",
+          cta: "Tule vapaaehtoiseksi",
+        },
       },
 
       footer: {
