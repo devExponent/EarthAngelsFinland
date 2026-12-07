@@ -18,6 +18,10 @@ import Partner7 from "../assets/Partner 7.png";
 import Partner8 from "../assets/Partner 8.png";
 import Jarritos from "../assets/jarritos.png";
 import Muusa from "../assets/MUUSA.png";
+import Partner9 from "../assets/Partner 9.png";
+import Partner10 from "../assets/Partner 10.png";
+import Partner11 from "../assets/Partner 11.png";
+import Partner12 from "../assets/Partner 12.png";
 
 const topPartners = [
   { src: Partner1, alt: "Old Folks" },
@@ -32,6 +36,10 @@ const partners = [
   { src: Partner8, alt: "Partner 8" },
   { src: Muusa, alt: "Partner 9" },
   { src: Jarritos, alt: "Partner 10" },
+  { src: Partner9, alt: "Partner 11" },
+  { src: Partner10, alt: "Partner 12" },
+  { src: Partner11, alt: "Partner 13" },
+  { src: Partner12, alt: "Partner 14" },
 ];
 
 export default function Footer() {
@@ -144,13 +152,13 @@ export default function Footer() {
         </div>
       </div>
       <div className="mx-auto max-w-7xl px-4 pb-10 sm:px-6 lg:px-8">
-        <div className="flex flex-nowrap items-center gap-6">
+        <div className="flex flex-wrap items-center gap-6">
           {topPartners.map((partner) => (
             <img
               key={partner.alt}
               src={partner.src}
               alt={partner.alt}
-              className="h-12 w-auto shrink-0 object-contain"
+              className="h-24 w-auto shrink-0 rounded-lg object-contain p-2 sm:h-28"
             />
           ))}
         </div>
@@ -159,13 +167,13 @@ export default function Footer() {
           Collaborating Partners
         </h2>
 
-        <div className="grid grid-cols-3 items-center gap-x-6 gap-y-6 sm:flex sm:flex-nowrap sm:overflow-x-auto">
+        <div className="grid grid-cols-2 items-center justify-items-center gap-x-6 gap-y-6 sm:flex sm:flex-wrap sm:justify-start sm:gap-x-8 sm:gap-y-8">
           {partners.map((partner) => (
             <img
               key={partner.alt}
               src={partner.src}
               alt={partner.alt}
-              className="h-10 w-auto max-w-full object-contain sm:h-12 sm:shrink-0"
+              className="h-20 w-auto max-w-full rounded-lg  object-contain p-2 sm:h-24 sm:shrink-0"
             />
           ))}
         </div>

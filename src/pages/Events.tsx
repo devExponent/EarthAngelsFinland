@@ -12,68 +12,75 @@ import EventBGG from "../assets/EventBGG.jpeg";
 import SoundofSouth from "../assets/SoundsOfSouth2.jpeg";
 import Rapu from "../assets/RapuExtravaganza.png";
 import HerSpace from "../assets/HerSpace.png";
+import Blacktie from "../assets/Black Tie Awards Gala (Website).png";
+import OpeningDay27 from "../assets/OpeningDay 2027.png";
+import valentinePic from "../assets/SIL' 27 Day 3 - Valentine's Day Flyer.png";
 
 const LIBRARY_STUDIO = "Turku Main Library Studio, Linnankatu 2, 20100 Turku";
 
 const EVENT_2027 = [
   {
     id: 11,
-    title: "Exhibition: Say Their Names",
-    date: "2027-02-01",
-    time: "TBA",
-    location: LIBRARY_STUDIO,
-    description:
-      "Opening programme of Say It Loud Black History Month 2027, in celebration of Men in Turku. Theme: Echoes and Rhythms. The exhibition celebrates Sámi, Roma, Asian, African, Arab, Nordic, and diverse communities of the Americas.",
-    type: "exhibition",
-  },
-  {
-    id: 12,
-    title: "Echoes and Rhythms",
+    image: OpeningDay27,
+    title: "Opening Day: Echoes and Rhythms",
     date: "2027-02-06",
     time: "11:00 - 15:00",
     location: LIBRARY_STUDIO,
     description:
-      "Acknowledging Sámi Independence Day. Community activism and inclusion with Sámi, Roma, African, Nordic, Asian, Arab, and diverse communities of the Americas.",
+      "Join us for the opening day of Say It Loud Black History Month 2027, in celebration of Men in Turku. The day marks the official opening of the Say Their Names exhibition and highlights Sami National Day, with a drumming performance, acts from Sami, Roma, African, Nordic, Arab, Asian, and American communities, a snack buffet, and an open audience Q and A.",
     type: "seminar",
   },
   {
-    id: 13,
-    title: "Black History Month: Why Now? Why Finland?",
+    id: 12,
+    title: "Black History: Why Now, Why Finland?",
     date: "2027-02-10",
     time: "15:00 - 18:00",
     location: LIBRARY_STUDIO,
     description:
-      "An educational community discussion for teachers and students. Lecturer: Eugene Ufoka.",
+      "An educational community discussion for teachers and students on Black History: why now, and why Finland? Come to learn, ask questions, and share your perspective in an open conversation at the Turku Main Library studio.",
     type: "workshop",
   },
   {
-    id: 14,
-    title: "Valentine's Day Celebration / Open Mic",
+    id: 13,
+    image: valentinePic,
+    title: "Valentine's Day Celebration with Open Night Revisited",
     date: "2027-02-13",
-    time: "14:00 - 18:00",
+    time: "14:00 - 16:30",
     location: LIBRARY_STUDIO,
     description:
-      "Youth Night Revisited. A community event hosted by Bentality and Momma Aria.",
+      "Get together to network, meet new friends, and celebrate music at this Valentine's Day celebration with Open Night revisited. The 2026 performers will be there to make your day complete, and snacks will be served.",
     type: "performance",
   },
   {
-    id: 15,
-    title: "Immigration in Finland: The Pros and Cons",
-    date: "2027-02-18",
-    time: "14:00 - 19:00",
+    id: 14,
+    title: "A Community Town Hall: Immigration, Pros and Cons",
+    date: "2027-02-17",
+    time: "16:00 - 19:00",
     location: LIBRARY_STUDIO,
-    description: "Come share what's on your mind. An open discussion.",
+    description:
+      "A community town hall on immigration in Finland, looking at the pros and cons. Share what's on your mind and hear what others in the community have to say in an open discussion.",
     type: "workshop",
   },
   {
-    id: 16,
-    title: "The Blue-Eyed / Brown-Eyed Experiment",
+    id: 15,
+    title: "Movie Night",
     date: "2027-02-20",
     time: "14:00 - 16:00",
     location: LIBRARY_STUDIO,
     description:
-      "Movie night featuring Jane Elliott and her Blue-Eyed / Brown-Eyed Experiment.",
+      "Come share an entertaining movie with the community and, at the same time, enlighten yourself with new awakening thoughts. A relaxed afternoon to watch, reflect, and connect.",
     type: "movie",
+  },
+  {
+    id: 16,
+    image: Blacktie,
+    title: "Grand Finale: Echoes and Rhythms Black Tie Awards Gala",
+    date: "2027-02-27",
+    time: "18:00 - 22:00",
+    location: "Taiteen Talo Main Hall, Nunnankatu 4, 20700 Turku, Finland",
+    description:
+      "The Grand Finale of Say It Loud Black History Month 2027 at Taiteen Talo Main Hall. Enjoy a red carpet welcome, a viewing of the Say Their Names exhibition featuring the Men in Turku award nominees, a gala dinner, the awards ceremony, and a cultural celebration with DJ, music, and dance.",
+    type: "social",
   },
 ];
 
@@ -228,7 +235,7 @@ export default function Events() {
           <h1 className="text-3xl font-extrabold">Events</h1>
           <p className="mt-2 font-bold text-2xl">
             Join us for "Say It Loud" Black History Month celebration in
-            February 2026
+            February 2027
           </p>
         </div>
 
