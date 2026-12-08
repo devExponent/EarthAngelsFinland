@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useTranslation } from "react-i18next";
 
 import OpeningIMG from "../assets/OpeningDayIMG.jpg";
 import Eventcard from "../components/Eventcard";
@@ -14,7 +15,11 @@ import Rapu from "../assets/RapuExtravaganza.png";
 import HerSpace from "../assets/HerSpace.png";
 import Blacktie from "../assets/Black Tie Awards Gala (Website).png";
 import OpeningDay27 from "../assets/OpeningDay 2027.png";
-import valentinePic from "../assets/SIL' 27 Day 3 - Valentine's Day Flyer.png";
+import valentinePic from "../assets/Valentine.png";
+import BlacktieSuomeksi from "../assets/Black Tie Awards Gala SUOMEKS.png";
+import MovieNgt from "../assets/Movie night.png";
+import ImmigrationImg from "../assets/Immigration.png";
+import WhyNowImg from "../assets/WhyNowImg.png";
 
 const LIBRARY_STUDIO = "Turku Main Library Studio, Linnankatu 2, 20100 Turku";
 
@@ -32,6 +37,7 @@ const EVENT_2027 = [
   },
   {
     id: 12,
+    image: WhyNowImg,
     title: "Black History: Why Now, Why Finland?",
     date: "2027-02-10",
     time: "15:00 - 18:00",
@@ -53,8 +59,9 @@ const EVENT_2027 = [
   },
   {
     id: 14,
+    image: ImmigrationImg,
     title: "A Community Town Hall: Immigration, Pros and Cons",
-    date: "2027-02-17",
+    date: "2027-02-18",
     time: "16:00 - 19:00",
     location: LIBRARY_STUDIO,
     description:
@@ -63,9 +70,10 @@ const EVENT_2027 = [
   },
   {
     id: 15,
+    image: MovieNgt,
     title: "Movie Night",
     date: "2027-02-20",
-    time: "14:00 - 16:00",
+    time: "13:00 - 16:00",
     location: LIBRARY_STUDIO,
     description:
       "Come share an entertaining movie with the community and, at the same time, enlighten yourself with new awakening thoughts. A relaxed afternoon to watch, reflect, and connect.",
@@ -74,6 +82,7 @@ const EVENT_2027 = [
   {
     id: 16,
     image: Blacktie,
+    imageFi: BlacktieSuomeksi,
     title: "Grand Finale: Echoes and Rhythms Black Tie Awards Gala",
     date: "2027-02-27",
     time: "18:00 - 22:00",
@@ -210,8 +219,15 @@ const EVENTS_2026 = [
 
 const ALL_EVENTS = [...EVENT_2027, ...EVENTS_2026];
 
+const getEventImage = (
+  event: { image: string; imageFi?: string },
+  isFinnish: boolean,
+) => (isFinnish && event.imageFi ? event.imageFi : event.image);
+
 export default function Events() {
   const [filter, setFilter] = useState<"all" | "upcoming" | "past">("upcoming");
+  const { i18n } = useTranslation();
+  const isFinnish = i18n.resolvedLanguage === "fi";
 
   const now = new Date();
   const filtered = ALL_EVENTS.filter((event) => {
@@ -220,6 +236,11 @@ export default function Events() {
     if (filter === "past") return eventDate < now;
     return true;
   });
+
+  const localized = filtered.map((event) => ({
+    ...event,
+    image: getEventImage(event, isFinnish),
+  }));
 
   return (
     <section className="relative overflow-hidden">
@@ -256,7 +277,9 @@ export default function Events() {
           ))}
         </div>
 
-        <Eventcard filtered={filtered} />
+        <div className="mx-auto w-full md:w-2/3">
+          <Eventcard filtered={localized} />
+        </div>
       </div>
     </section>
   );
