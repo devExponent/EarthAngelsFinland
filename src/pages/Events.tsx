@@ -51,7 +51,7 @@ const EVENT_2027 = [
     image: valentinePic,
     title: "Valentine's Day Celebration with Open Night Revisited",
     date: "2027-02-13",
-    time: "14:00 - 16:30",
+    time: "11:00 - 15:00",
     location: LIBRARY_STUDIO,
     description:
       "Get together to network, meet new friends, and celebrate music at this Valentine's Day celebration with Open Night revisited. The 2026 performers will be there to make your day complete, and snacks will be served.",
