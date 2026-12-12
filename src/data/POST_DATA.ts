@@ -32,7 +32,7 @@ export const POSTS: Post[] = [
   {
     id: "fuuga",
     title:
-      "EartheAngels of Finland attendedinnish Citizenship and Independence Celebration.",
+      "EartheAngels of Finland attended the Finnish Citizenship and Independence Celebration.",
     image: WithPiiaElo,
     description:
       "EarthAngels of Finland ry attended the City of Turku's Finnish Citizenship and Independence Celebration at Musiikkitalo Fuuga",
