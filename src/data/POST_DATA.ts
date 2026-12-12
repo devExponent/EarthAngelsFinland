@@ -31,7 +31,8 @@ import WithPiiaElo from "../assets/withPiia_Elo_.jpg";
 export const POSTS: Post[] = [
   {
     id: "fuuga",
-    title: "EartheAngels of Finland attend Fuuga 2026",
+    title:
+      "EartheAngels of Finland attendedinnish Citizenship and Independence Celebration.",
     image: WithPiiaElo,
     description:
       "EarthAngels of Finland ry attended the City of Turku's Finnish Citizenship and Independence Celebration at Musiikkitalo Fuuga",
