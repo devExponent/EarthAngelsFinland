@@ -18,22 +18,23 @@ import OurvisionHighlight from "../components/Posts/ourVisionHighlights";
 import JuneteenthSaveTheDate from "../components/Posts/Juneteenth";
 import WomensDay from "../components/Posts/WomensDay";
 import OpenMic from "../components/Posts/OpenMic";
-import ChrodaWellbeingEvening from "../components/Posts/Chrodawellbeingevening"
+import ChrodaWellbeingEvening from "../components/Posts/Chrodawellbeingevening";
 import HerSpaceHighlights from "../pages/HerSpaceHighlights";
 import RapuHighlights from "../pages/RapuHighlights";
 import HealthwellnessHighlights from "./Posts/HealthwellnessHighlights";
 import NigeriaIndependence from "./Posts/NigeriaIndependece";
 import MariLahtiSupport from "./Posts/MariLahtiSupport";
 import NominateAnEarthAngel from "../pages/HomeSections/Nominateanearthangel";
-
+import Fuuga from "./Posts/Fuuga";
 
 const POST_COMPONENTS: Record<string, React.ComponentType> = {
-  "nominateAnEarthAngel" : NominateAnEarthAngel,
+  fuuga: Fuuga,
+  nominateAnEarthAngel: NominateAnEarthAngel,
   "mari-lahti-support": MariLahtiSupport,
-  "Nigeria-independence" : NigeriaIndependence,
-  "HealthWellness" : HealthwellnessHighlights,
-"Rapu highlights": RapuHighlights,
-"her-space-retreat-highlights": HerSpaceHighlights,
+  "Nigeria-independence": NigeriaIndependence,
+  HealthWellness: HealthwellnessHighlights,
+  "Rapu highlights": RapuHighlights,
+  "her-space-retreat-highlights": HerSpaceHighlights,
   "chroda-wellbeing-evening": ChrodaWellbeingEvening,
   "art-house-newsletter": ArtHouseNewsletter,
   "chroda-week": ChrodaWeekHighlight,

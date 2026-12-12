@@ -26,8 +26,18 @@ import Health7 from "../assets/Health7.jpeg";
 import Indepednce1 from "../assets/independence1.jpeg";
 import MommaLahti from "../assets/Momma-Lahti.jpeg";
 import NominatAnEarthAngel from "../assets/NominateAnEarthangel.png";
+import WithPiiaElo from "../assets/withPiia_Elo_.jpg";
 
 export const POSTS: Post[] = [
+  {
+    id: "fuuga",
+    title: "EartheAngels of Finland attend Fuuga 2026",
+    image: WithPiiaElo,
+    description:
+      "EarthAngels of Finland ry attended the City of Turku's Finnish Citizenship and Independence Celebration at Musiikkitalo Fuuga",
+    tag: "event",
+  },
+
   {
     id: "nominateAnEarthAngel",
     title: "Nominate an Earth Angel",
