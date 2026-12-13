@@ -15,6 +15,7 @@ import Rapu from "../assets/RapuExtravaganza.png";
 import HerSpace from "../assets/HerSpace.png";
 import Blacktie from "../assets/Black Tie Awards Gala (Website).png";
 import OpeningDay27 from "../assets/OpeningDay 2027.png";
+import OpeningDay27Suomeksi from "../assets/OpeningDay27Suom.png";
 import valentinePic from "../assets/Valentine.png";
 import BlacktieSuomeksi from "../assets/Black Tie Awards Gala SUOMEKS.png";
 import MovieNgt from "../assets/Movie night.png";
@@ -27,6 +28,7 @@ const EVENT_2027 = [
   {
     id: 11,
     image: OpeningDay27,
+    imageFi: OpeningDay27Suomeksi,
     title: "Opening Day: Echoes and Rhythms",
     date: "2027-02-06",
     time: "11:00 - 15:00",
@@ -89,6 +91,7 @@ const EVENT_2027 = [
     location: "Taiteen Talo Main Hall, Nunnankatu 4, 20700 Turku, Finland",
     description:
       "The Grand Finale of Say It Loud Black History Month 2027 at Taiteen Talo Main Hall. Enjoy a red carpet welcome, a viewing of the Say Their Names exhibition featuring the Men in Turku award nominees, a gala dinner, the awards ceremony, and a cultural celebration with DJ, music, and dance.",
+    link: "https://docs.google.com/forms/d/e/1FAIpQLScb2mvIImx3O1607rBjv8S0jye2VdpTu0G9rbJESKGNCmNU3A/viewform",
     type: "social",
   },
 ];
