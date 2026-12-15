@@ -149,6 +149,10 @@ export default function Footer() {
                 <span className="break-all">earthangelsfinland@gmail.com</span>
               </a>
 
+              <span className="mb-3 block text-base font-bold sm:text-lg">
+                EAOF's Y-tunnus (PR number): 2390176-8
+              </span>
+
               <div className="flex items-start gap-3">
                 <MapPinIcon className="mt-1 h-6 w-6 shrink-0" />
                 <span className="break-words">
