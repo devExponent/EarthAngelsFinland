@@ -196,6 +196,7 @@ const resources = {
             title: "Nominate an EarthAngel",
             deadline: "Deadline: December 15, 2026",
             cta: "Nominate Now",
+            rsvp: "Reserve a spot",
           },
           exhibition: {
             imageAlt: "Say It Loud Black History Month 2027 programme poster",
@@ -511,6 +512,7 @@ const resources = {
             title: "Ehdota EarthAngelia",
             deadline: "Määräaika: 15.12.2026",
             cta: "Tee ehdotus nyt",
+            rsvp: "varaa paikka",
           },
           exhibition: {
             imageAlt: "Say It Loud Black History Month 2027 -ohjelman juliste",
