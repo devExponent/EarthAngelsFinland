@@ -229,7 +229,7 @@ const getEventImage = (
 
 export default function Events() {
   const [filter, setFilter] = useState<"all" | "upcoming" | "past">("upcoming");
-  const { i18n } = useTranslation();
+  const { t, i18n } = useTranslation();
   const isFinnish = i18n.resolvedLanguage === "fi";
 
   const now = new Date();
@@ -243,6 +243,16 @@ export default function Events() {
   const localized = filtered.map((event) => ({
     ...event,
     image: getEventImage(event, isFinnish),
+    title: t(`events.items.${event.id}.title`, { defaultValue: event.title }),
+    description: t(`events.items.${event.id}.description`, {
+      defaultValue: event.description,
+    }),
+    location:
+      event.location === LIBRARY_STUDIO
+        ? t("events.libraryStudio", { defaultValue: LIBRARY_STUDIO })
+        : t(`events.items.${event.id}.location`, {
+            defaultValue: event.location,
+          }),
   }));
 
   return (
@@ -256,10 +266,14 @@ export default function Events() {
 
       <div className="relative z-10 space-y-6 py-30 w-10/12 md:w-6/12 mx-auto text-white">
         <div>
-          <h1 className="text-3xl font-extrabold">Events</h1>
+          <h1 className="text-3xl font-extrabold">
+            {t("events.title", { defaultValue: "Events" })}
+          </h1>
           <p className="mt-2 font-bold text-2xl">
-            Join us for "Say It Loud" Black History Month celebration in
-            February 2027
+            {t("events.subtitle", {
+              defaultValue:
+                'Join us for "Say It Loud" Black History Month celebration in February 2027',
+            })}
           </p>
         </div>
 
@@ -275,7 +289,9 @@ export default function Events() {
                   : "text-white bg-black hover:bg-blue-300 hover:text-black",
               ].join(" ")}
             >
-              {tab.charAt(0).toUpperCase() + tab.slice(1)}
+              {t(`events.tabs.${tab}`, {
+                defaultValue: tab.charAt(0).toUpperCase() + tab.slice(1),
+              })}
             </button>
           ))}
         </div>

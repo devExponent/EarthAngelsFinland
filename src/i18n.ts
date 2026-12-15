@@ -763,6 +763,51 @@ const resources = {
         alt: "EarthAngels of Finlandin tiimi Turun pormestari Piia Elon kanssa",
       },
 
+      events: {
+        title: "Tapahtumat",
+        subtitle:
+          'Tule mukaan "Say It Loud" Black History Month -juhlaan helmikuussa 2027',
+        tabs: {
+          all: "Kaikki",
+          upcoming: "Tulevat",
+          past: "Menneet",
+        },
+        libraryStudio: "Turun pääkirjaston studio, Linnankatu 2, 20100 Turku",
+        items: {
+          "11": {
+            title: "Avajaispäivä: Kaikuja ja rytmejä",
+            description:
+              "Tervetuloa Say It Loud Black History Month 2027 -tapahtuman avajaispäivään, jossa juhlistamme turkulaisia miehiä. Päivänä avataan virallisesti Say Their Names -näyttely ja nostetaan esiin saamelaisten kansallispäivä. Ohjelmassa on rumpuesitys, esityksiä saamelaisilta, romaneilta, afrikkalaisilta, pohjoismaisilta, arabialaisilta, aasialaisilta ja amerikkalaisilta yhteisöiltä, välipalabuffet sekä avoin yleisökeskustelu.",
+          },
+          "12": {
+            title: "Black History: miksi nyt, miksi Suomessa?",
+            description:
+              "Opetuksellinen yhteisökeskustelu opettajille ja opiskelijoille: miksi Black History nyt, ja miksi Suomessa? Tule oppimaan, kysymään ja jakamaan näkökulmasi avoimessa keskustelussa Turun pääkirjaston studiossa.",
+          },
+          "13": {
+            title: "Ystävänpäivän juhla ja Open Night palaa",
+            description:
+              "Tule verkostoitumaan, tapaamaan uusia ystäviä ja juhlimaan musiikkia ystävänpäivän juhlassa, jossa Open Night palaa. Vuoden 2026 esiintyjät ovat paikalla tekemässä päivästäsi täydellisen, ja tarjolla on välipalaa.",
+          },
+          "14": {
+            title: "Yhteisökeskustelu: maahanmuutto, hyvät ja huonot puolet",
+            description:
+              "Yhteisökeskustelu maahanmuutosta Suomessa, jossa tarkastellaan sen hyviä ja huonoja puolia. Kerro, mitä sinulla on mielessä, ja kuule, mitä muut yhteisössä ajattelevat, avoimessa keskustelussa.",
+          },
+          "15": {
+            title: "Elokuvailta",
+            description:
+              "Tule katsomaan viihdyttävä elokuva yhdessä yhteisön kanssa ja samalla virkistämään mieltäsi uusilla herättävillä ajatuksilla. Rento iltapäivä katsomiseen, pohtimiseen ja yhteyden rakentamiseen.",
+          },
+          "16": {
+            title: "Päätösjuhla: Kaikuja ja rytmejä, Black Tie -palkintogaala",
+            location: "Taiteen talon pääsali, Nunnankatu 4, 20700 Turku, Suomi",
+            description:
+              "Say It Loud Black History Month 2027 -tapahtuman päätösjuhla Taiteen talon pääsalissa. Luvassa on punaisen maton vastaanotto, Say Their Names -näyttelyn katselu Men in Turku -palkintoehdokkaiden kera, gaalaillallinen, palkintojenjako sekä kulttuurijuhla DJ:n, musiikin ja tanssin kera.",
+          },
+        },
+      },
+
       footer: {
         meetUs: {
           title: "Tutustu",
