@@ -7,6 +7,7 @@ import NewsPostsCarousel from "../components/newsPostCarousel";
 // import HerSpaceHighlights from "./HerSpaceHighlights";
 // import Bhmvolunteer from "./HomeSections/Bhmvolunteer ";
 import BHM from "./HomeSections/BHM";
+import FuugaHighlights from "../components/Posts/FuugaHighlight";
 
 export default function Home() {
   return (
@@ -15,6 +16,7 @@ export default function Home() {
       {/* <HeroSection /> */}
       {/* <NominateAnEarthAngel /> */}
       {/* <Bhmvolunteer /> */}
+      {/* <FuugaHighlights /> */}
       <NewsPostsCarousel />
       {/* <RapuHighlights /> */}
       {/* <HerSpaceHighlights /> */}

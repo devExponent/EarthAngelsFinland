@@ -218,6 +218,63 @@ const resources = {
         },
       },
 
+      fuuga: {
+        label: "Community Recap · 30 November 2026",
+        title: "Celebrating New Citizens at",
+        titleAccent: "Musiikkitalo Fuuga",
+        fiName: "Suomen kansalaisuuden saaneiden ja itsenäisyyden juhla",
+        intro1:
+          "On Monday 30 November 2026, EarthAngels of Finland ry attended the City of Turku's Finnish Citizenship and Independence Celebration at Musiikkitalo Fuuga. For the first time, the city brought two long-standing traditions together in one evening: the celebration for people who have received Finnish citizenship, and the multicultural Independence Day celebration.",
+        intro2:
+          "It was an evening about belonging, and our team was proud to be in the room. We were also honoured to have our photo taken with Piia Elo, the Mayor of Turku.",
+        facts: [
+          { label: "Date", value: "Monday, 30 November 2026" },
+          { label: "Time", value: "17:00 to 20:00" },
+          {
+            label: "Venue",
+            value:
+              "Musiikkitalo Fuuga, Ateljee hall, Itäinen Rantakatu 24, Turku",
+          },
+          { label: "Organised by", value: "City of Turku" },
+        ],
+        galleryLabel: "Moments from the Evening",
+        mayorCaption: "With Turku Mayor Piia Elo",
+        mayorSub: "The EarthAngels of Finland team",
+        aboutLabel: "About the Celebration",
+        aboutTitle: "A Turku Tradition, Made Bigger",
+        aboutBody:
+          "Turku held the first citizenship celebration in Finland back in 2004, and the city has been welcoming its new citizens ever since. This year's evening carried that tradition forward in a new form, joining it with the multicultural Independence Day celebration.",
+        highlights: [
+          {
+            title: "Two traditions, one celebration",
+            body: "The citizenship celebration and the multicultural Independence Day celebration came together for the first time, creating one shared evening for the whole community.",
+          },
+          {
+            title: "Multicultural and Anti-Racist Act of the Year",
+            body: "The city presented its yearly award during the evening. This year it went to MLL's Friend for Immigrant Mothers activity (Ystäväksi maahanmuuttajaäidille), recognising everyday work for multiculturalism and equality in Turku.",
+          },
+          {
+            title: "New citizens' own stories",
+            body: "New citizens shared their personal journeys to Finnish citizenship, a reminder that every path is different and every story deserves to be heard.",
+          },
+        ],
+        closingTitle: "Belonging Is Built Together",
+        closing1:
+          "EarthAngels of Finland exists to celebrate and support the people who make Finland home. Evenings like this one show what that looks like in practice.",
+        closing2:
+          "Congratulations to everyone celebrated that night, and thank you to the City of Turku for bringing the community together.",
+        cta: "See Our Upcoming Events",
+        alt: {
+          team: "EarthAngels of Finland at the Finnish Citizenship and Independence Celebration",
+          guests:
+            "Guests at the Finnish Citizenship and Independence Celebration at Musiikkitalo Fuuga",
+          mayor: "The EarthAngels of Finland team with Turku Mayor Piia Elo",
+          moment:
+            "Moment from the Finnish Citizenship and Independence Celebration",
+          celebration: "Moment from the celebration at Musiikkitalo Fuuga",
+        },
+      },
+
       footer: {
         meetUs: {
           title: "Meet Us",
@@ -464,6 +521,225 @@ const resources = {
           title: "Tule vapaaehtoiseksi tai yhteistyökumppaniksi",
           body: "Lähde mukaan vapaaehtoiseksi vuonna 2027 tai ryhdy yhteistyökumppaniksemme ja tue yhteisöllistä vaikuttavuutta.",
           cta: "Tule vapaaehtoiseksi",
+        },
+      },
+
+      postsUi: {
+        stayUpdated: "Pysy ajan tasalla",
+        heading: "Uusimmat EarthAngelsilta",
+        subtitle: "Tapahtumia, uutisia ja yhteisön ajankohtaisia asioita.",
+        swipe: "Pyyhkäise nähdäksesi lisää",
+        readMore: "Lue lisää",
+        backHome: "Takaisin etusivulle",
+        notFound: "Julkaisua ei löytynyt",
+      },
+
+      tags: {
+        event: "Tapahtuma",
+        community: "Yhteisö",
+        news: "Uutiset",
+        festival: "Festivaali",
+        offer: "Tarjous",
+        spotlight: "Kohokohta",
+        volunteer: "Vapaaehtoiset",
+        award: "Palkinto",
+        resource: "Resurssi",
+        action: "Toiminta",
+      },
+
+      posts: {
+        fuuga: {
+          title:
+            "EarthAngels of Finland osallistui Suomen kansalaisuuden saaneiden ja itsenäisyyden juhlaan",
+          description:
+            "EarthAngels of Finland ry osallistui Turun kaupungin Suomen kansalaisuuden saaneiden ja itsenäisyyden juhlaan Musiikkitalo Fuugassa.",
+        },
+        nominateAnEarthAngel: {
+          title: "Ehdota Earth Angelia",
+          description:
+            "Vuoden 2027 Say It Loud Black History Month -tapahtumassa Suomessa juhlistamme turkulaisia miehiä, jotka pitävät yhteisönsä hiljaa koossa. Tiedätkö miehen, joka ansaitsee tulla nähdyksi? Tee ehdotus jo tänään.",
+        },
+        "mari-lahti-support": {
+          title: "EarthAngels tukee Mari Lahtea eduskuntaan",
+          description:
+            "Tuemme Mari Lahtea hänen pyrkimyksessään eduskuntaan. Hän on yhteisömme todellinen liittolainen, joka on tullut paikalle, kuunnellut ja ryhtynyt toimiin.",
+        },
+        "Nigeria-independence": {
+          title: "Nigeria @66: itsenäisyyspäivä",
+          description:
+            "Nigeria @66 -itsenäisyyspäivän katsaus. Tapahtuman kuvat ja tarina kokonaisuudessaan.",
+        },
+        HealthWellness: {
+          title: "Hyvinvointipäivä maahanmuuttajille",
+          description:
+            "Ilmaiset terveystarkastukset ja neuvonta: näin päivä sujui.",
+        },
+        "Rapu highlights": {
+          title: "Rapu Extravaganza",
+          description: "Näin rapujuhlat sujuivat.",
+        },
+        "her-space-retreat-highlights": {
+          title: "Her Space Retreat 2026",
+          description: "Her Space Retreat: näin päivä sujui.",
+        },
+        "her-space-retreat": {
+          title: "Her Space Retreat 2026",
+          description:
+            "Koko päivän seminaari naisten terveydestä, paranemisesta ja yhteydestä. Lauantaina 26.9.2026 Taiteen talossa Turussa.",
+        },
+        "community-spotlight": {
+          title: "Rapu Extravaganza ja Momma Arian kunniakirja",
+          description:
+            "Tule mukaan perinteiseen suomalaiseen rapujuhlaan ja lue, miten Ceci Educare Oy Finland myönsi Momma Arialle kunniakirjan.",
+        },
+        "chroda-wellbeing-evening": {
+          title: "Kulttuurinen hyvinvointi-ilta: CHRODA-viikko 2026",
+          description:
+            "Tule mukaan CHRODA-viikon päätösiltaan. Illan ohjelmassa on pääpuheita, esityksiä, paneelikeskustelu, muotinäytös ja palkintojenjako Malmitalossa Helsingissä 12.9.2026.",
+        },
+        "board-meeting": {
+          title: "EarthAngels tapasi Mari Lahden, Turun kaupunki",
+          description:
+            "Onnistunut tapaaminen Turun kaupungin kanssa, jossa käsiteltiin mielenterveyttä, naisten terveyttä, kulttuurista integraatiota ja ikääntyneiden tukea.",
+        },
+        "sounds-of-south": {
+          title: "Sounds of South -festivaali: kulttuurikatukulkue",
+          description:
+            "Näytä perintösi Turun kulttuurikarnevaalissa. 10.7.2026, lähtö Turun kauppatorilta.",
+        },
+        "momma-award": {
+          title: "Momma Aria sai kunniakirjan",
+          description:
+            "Ceci Educare Oy Finland kunnioitti MommaAriaa ensimmäisenä palkittunaan tunnustuksena hänen merkittävästä työstään osallisuuden edistämiseksi afrikkalaisen diasporan yhteisössä sekä Suomessa että maailmanlaajuisesti.",
+        },
+        "mboa-tilapia-offer": {
+          title: "Tilapialaatikon tarjous Mboa Marketissa",
+          description:
+            "Tuore tilapia kokonaisena laatikossa vain 17,99 €. Rajoitettu erä Mboa Marketissa Turussa.",
+        },
+        "mboa-market": {
+          title: "Maku kotoa: Mboa Market Turussa",
+          description:
+            "Mboa Market on Turun afrikkalainen minikauppa, jonka valikoimasta löytyy aitoja raaka-aineita, tuoreita tuotteita, mausteita ja perinteisiä tuotteita.",
+        },
+        WomensDayCelebration: {
+          title: "Kansainvälisen naistenpäivän juhla",
+          description:
+            "Kokoonnumme paitsi juhlistamaan, kuinka pitkälle olemme päässeet, myös muistuttamaan toisiamme siitä, kuinka voimakkaita jo olemme.",
+        },
+        "emma-tamankag": {
+          title: "Juhlimme Emma Tamankagia",
+          description:
+            "Emma Tamankag tarjoaa maksutonta terveysneuvontaa maahanmuuttajille Itäkeskuksessa. Hänestä kerrottiin Helsingin Sanomissa maaliskuussa 2026.",
+        },
+        "chroda-week": {
+          title: "CHRODA-viikko 2026: vapaaehtoisia tarvitaan",
+          description:
+            "HEED Finland etsii vapaaehtoisia kroonisten sairauksien tietoisuusviikolle 7.-12.9.2026 Helsingissä.",
+        },
+        "turku-award": {
+          title:
+            "Vuoden 2026 monikulttuurinen ja antirasistinen teko -palkinto",
+          description:
+            "Turun kaupunki otti vastaan ehdotuksia toimijoiksi, jotka rakentavat aitoa yhteyttä maahanmuuttajien ja paikallisen väestön välille.",
+        },
+        "yle-article": {
+          title: "Ei tarpeeksi suomalainen: kuka saa kuulua joukkoon?",
+          description:
+            "Ylen podcast-jakso pohtii kieltä, identiteettiä ja sitä, mitä kuuluminen oikeastaan tarkoittaa muuttuvassa Suomessa.",
+        },
+        openMicEvent: {
+          title: "Kansainvälinen Open Mic Youth Night",
+          description:
+            "Sähköistävä ilta täynnä lahjakkuutta, kulttuuria ja yhteisöllisyyttä, jossa juhlistetaan nuoria taiteilijoita eri puolilta maailmaa.",
+        },
+        "art-house-newsletter": {
+          title: "Mitä Taiteen talossa tapahtuu",
+          description:
+            "Kesäajan aukioloajat, Tuomiokirkkosillan raitiotiehankkeen infotilaisuus ja tulevat Brinkkalan pihan tapahtumat.",
+        },
+        JuneteenthFreedomDay: {
+          title: "Juneteenth: kansainvälinen vapauden päivä",
+          description:
+            "Juneteenth muistuttaa päivästä vuonna 1865, jolloin Yhdysvaltojen viimeiset orjuutetut ihmiset kuulivat vihdoin vapaudestaan. Se on päivä, joka kuuluu meille kaikille.",
+        },
+        "turku-events": {
+          title: "Mitä tehdä Turussa ympäri vuoden",
+          description:
+            "Ruisrockista joulutoriin: Turussa tapahtuu joka kuukausi jotain kaikille.",
+        },
+        "infofinland-app": {
+          title: "Uusi InfoFinland-sovellus: nyt 26 kielellä",
+          description:
+            "Ilmainen sovellus auttaa tulijoita löytämään luotettavaa tietoa elämästä, oikeuksista ja työnteosta Suomessa.",
+        },
+        "video-and-petition": {
+          title: "Tue sukupuolten tasa-arvoa: UN Women Suomi",
+          description:
+            "Käy UN Women Suomen sivuilla, vastaa heidän kyselyynsä ja katso vaikuttava video islamista ja tasa-arvosta.",
+        },
+        ourvision: {
+          title: "Ourvision-laulukilpailu: maahanmuuttajien lahjakkuudet esiin",
+          description:
+            "Helsinkiläinen laulukilpailu antaa maahanmuuttajille näyttämön, ja esiintyjät edustavat kulttuureja Afrikasta, Aasiasta, Lähi-idästä ja muualta.",
+        },
+      },
+
+      fuuga: {
+        label: "Yhteisöraportti · 30. marraskuuta 2026",
+        title: "Uusia kansalaisia juhlimassa",
+        titleAccent: "Musiikkitalo Fuugassa",
+        fiName: "Suomen kansalaisuuden saaneiden ja itsenäisyyden juhla",
+        intro1:
+          "Maanantaina 30. marraskuuta 2026 EarthAngels of Finland ry osallistui Turun kaupungin Suomen kansalaisuuden saaneiden ja itsenäisyyden juhlaan Musiikkitalo Fuugassa. Kaupunki toi nyt ensimmäistä kertaa yhteen kaksi pitkään jatkunutta perinnettä samaan iltaan: Suomen kansalaisuuden saaneiden juhlan ja monikulttuurisen itsenäisyysjuhlan.",
+        intro2:
+          "Ilta kertoi kuulumisesta, ja tiimimme oli ylpeä saadessaan olla paikalla. Meillä oli myös kunnia saada yhteiskuva Turun pormestarin Piia Elon kanssa.",
+        facts: [
+          { label: "Päivämäärä", value: "Maanantai 30. marraskuuta 2026" },
+          { label: "Aika", value: "klo 17.00-20.00" },
+          {
+            label: "Paikka",
+            value:
+              "Musiikkitalo Fuuga, Ateljee-sali, Itäinen Rantakatu 24, Turku",
+          },
+          { label: "Järjestäjä", value: "Turun kaupunki" },
+        ],
+        galleryLabel: "Hetkiä illasta",
+        mayorCaption: "Turun pormestari Piia Elon kanssa",
+        mayorSub: "EarthAngels of Finlandin tiimi",
+        aboutLabel: "Tietoa juhlasta",
+        aboutTitle: "Turkulainen perinne, entistä suurempana",
+        aboutBody:
+          "Turku järjesti Suomen ensimmäisen kansalaisuusjuhlan jo vuonna 2004, ja kaupunki on tervehtinyt uusia kansalaisiaan siitä lähtien. Tämän vuoden ilta jatkoi perinnettä uudessa muodossa yhdistämällä sen monikulttuuriseen itsenäisyysjuhlaan.",
+        highlights: [
+          {
+            title: "Kaksi perinnettä, yksi juhla",
+            body: "Kansalaisuusjuhla ja monikulttuurinen itsenäisyysjuhla yhdistyivät ensimmäistä kertaa, ja syntyi yksi yhteinen ilta koko yhteisölle.",
+          },
+          {
+            title: "Vuoden monikulttuurinen ja antirasistinen teko",
+            body: "Kaupunki jakoi vuosittaisen palkintonsa illan aikana. Tänä vuonna se meni MLL:n Ystäväksi maahanmuuttajaäidille -toiminnalle, ja se tunnusti arjen työtä monikulttuurisuuden ja yhdenvertaisuuden eteen Turussa.",
+          },
+          {
+            title: "Uusien kansalaisten omat tarinat",
+            body: "Uudet kansalaiset kertoivat omasta matkastaan Suomen kansalaisuuteen, mikä muistutti siitä, että jokaisen polku on erilainen ja jokaisen tarina ansaitsee tulla kuulluksi.",
+          },
+        ],
+        closingTitle: "Kuuluminen rakennetaan yhdessä",
+        closing1:
+          "EarthAngels of Finland on olemassa juhlistaakseen ja tukeakseen ihmisiä, jotka tekevät Suomesta kotinsa. Tällaiset illat näyttävät, miltä se näyttää käytännössä.",
+        closing2:
+          "Onnittelut kaikille sinä iltana juhlituille, ja kiitos Turun kaupungille yhteisön kokoamisesta.",
+        cta: "Katso tulevat tapahtumamme",
+        alt: {
+          team: "EarthAngels of Finland Suomen kansalaisuuden saaneiden ja itsenäisyyden juhlassa",
+          guests:
+            "Vieraita Suomen kansalaisuuden saaneiden ja itsenäisyyden juhlassa Musiikkitalo Fuugassa",
+          mayor:
+            "EarthAngels of Finlandin tiimi Turun pormestari Piia Elon kanssa",
+          moment:
+            "Hetki Suomen kansalaisuuden saaneiden ja itsenäisyyden juhlasta",
+          celebration: "Hetki juhlasta Musiikkitalo Fuugassa",
         },
       },
 

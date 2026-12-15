@@ -1,8 +1,10 @@
 import { useRef } from "react";
 import { NavLink } from "react-router-dom";
 import { POSTS, type Post } from "../data/POST_DATA";
+import { useTranslation } from "react-i18next";
 
 function PostCard({ post }: { post: Post }) {
+  const { t } = useTranslation();
   return (
     <NavLink
       to={`/posts/${post.id}`}
@@ -20,19 +22,21 @@ function PostCard({ post }: { post: Post }) {
       <div className="p-5">
         {post.tag && (
           <span className="inline-block text-xs font-bold uppercase tracking-widest text-[#0097D0] mb-2">
-            {post.tag}
+            {t(`tags.${post.tag.toLowerCase()}`, { defaultValue: post.tag })}
           </span>
         )}
         <h3 className="text-[#0B1D13] font-bold text-lg leading-snug mb-2 line-clamp-2">
-          {post.title}
+          {t(`posts.${post.id}.title`, { defaultValue: post.title })}
         </h3>
         {post.description && (
           <p className="text-[#6B7280] text-sm leading-relaxed line-clamp-3">
-            {post.description}
+            {t(`posts.${post.id}.description`, {
+              defaultValue: post.description,
+            })}
           </p>
         )}
         <span className="inline-block mt-4 text-[#0097D0] text-sm font-semibold">
-          Read more →
+          {t("postsUi.readMore", { defaultValue: "Read more" })} →
         </span>
       </div>
     </NavLink>
@@ -40,6 +44,7 @@ function PostCard({ post }: { post: Post }) {
 }
 
 export default function NewsPostsCarousel() {
+  const { t } = useTranslation();
   const scrollRef = useRef<HTMLDivElement>(null);
 
   const scroll = (dir: "left" | "right") => {
@@ -55,16 +60,18 @@ export default function NewsPostsCarousel() {
       <div className="w-10/12 lg:w-9/12 mx-auto">
         <div className="text-center mb-12">
           <span className="inline-block bg-white text-[#4a4a4a] text-2xl uppercase tracking-[0.25em] font-extrabold mb-3 px-16 py-3 rounded-full">
-            Stay Updated
+            {t("postsUi.stayUpdated", { defaultValue: "Stay Updated" })}
           </span>
           <h2
             className="text-[#0B1D13] text-4xl md:text-5xl lg:text-6xl font-bold"
             style={{ fontFamily: "'Georgia', serif" }}
           >
-            Latest from EarthAngels
+            {t("postsUi.heading", { defaultValue: "Latest from EarthAngels" })}
           </h2>
           <p className="mt-4 text-[#6B7280] text-lg md:text-xl font-bold">
-            Events, news, and community updates.
+            {t("postsUi.subtitle", {
+              defaultValue: "Events, news, and community updates.",
+            })}
           </p>
         </div>
 

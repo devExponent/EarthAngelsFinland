@@ -1,3 +1,4 @@
+import { useTranslation } from "react-i18next";
 import { useParams, NavLink } from "react-router-dom";
 
 import ArtHouseNewsletter from "../components/Posts/ArtHouse";
@@ -57,18 +58,21 @@ const POST_COMPONENTS: Record<string, React.ComponentType> = {
 };
 
 export default function PostDetailPage() {
+  const { t } = useTranslation();
   const { id } = useParams<{ id: string }>();
   const PostComponent = id ? POST_COMPONENTS[id] : undefined;
 
   if (!PostComponent) {
     return (
       <div className="min-h-screen bg-[#F7F5F0] flex flex-col items-center justify-center gap-6 px-4">
-        <h1 className="text-3xl font-bold text-[#0B1D13]">Post not found</h1>
+        <h1 className="text-3xl font-bold text-[#0B1D13]">
+          {t("postsUi.notFound", { defaultValue: "Post not found" })}d
+        </h1>
         <NavLink
           to="/"
           className="text-[#0097D0] font-semibold hover:underline underline-offset-4"
         >
-          ← Back to Home
+          {t("postsUi.backHome", { defaultValue: "← Back to Home" })}
         </NavLink>
       </div>
     );
@@ -82,7 +86,7 @@ export default function PostDetailPage() {
             to="/"
             className="inline-flex items-center gap-2 text-[#0097D0] font-semibold text-sm uppercase tracking-widest hover:underline underline-offset-4"
           >
-            ← Back to Home
+            {t("postsUi.backHome", { defaultValue: "← Back to Home" })}
           </NavLink>
         </div>
       </div>
