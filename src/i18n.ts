@@ -275,6 +275,15 @@ const resources = {
         },
       },
 
+      fuugaHighlight: {
+        label: "Latest News",
+        title:
+          "We attended the Finnish Citizenship and Independence Celebration",
+        body: "EarthAngels of Finland ry attended the City of Turku's celebration at Musiikkitalo Fuuga on 30 November 2026, and had our photo taken with Turku Mayor Piia Elo.",
+        cta: "Read more",
+        alt: "The EarthAngels of Finland team with Turku Mayor Piia Elo",
+      },
+
       footer: {
         meetUs: {
           title: "Meet Us",
@@ -741,6 +750,15 @@ const resources = {
             "Hetki Suomen kansalaisuuden saaneiden ja itsenäisyyden juhlasta",
           celebration: "Hetki juhlasta Musiikkitalo Fuugassa",
         },
+      },
+
+      fuugaHighlight: {
+        label: "Uusimmat uutiset",
+        title:
+          "Osallistuimme Suomen kansalaisuuden saaneiden ja itsenäisyyden juhlaan",
+        body: "EarthAngels of Finland ry osallistui Turun kaupungin juhlaan Musiikkitalo Fuugassa 30.11.2026 ja sai yhteiskuvan Turun pormestari Piia Elon kanssa.",
+        cta: "Lue lisää",
+        alt: "EarthAngels of Finlandin tiimi Turun pormestari Piia Elon kanssa",
       },
 
       footer: {
