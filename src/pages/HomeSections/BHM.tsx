@@ -184,17 +184,17 @@ const BHM = () => {
                 <p className="text-base md:text-lg font-semibold text-[#1F2927]">
                   {t("bhm.productions.blackTie.details")}
                 </p>
+                <a
+                  href="https://docs.google.com/forms/d/e/1FAIpQLScb2mvIImx3O1607rBjv8S0jye2VdpTu0G9rbJESKGNCmNU3A/viewform"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center rounded-lg bg-[#2D4F5B] px-6 py-3 text-base font-semibold text-white transition hover:bg-[#1F3A43]"
+                >
+                  {t("bhm.productions.nominate.rsvp")}
+                </a>
                 <p className="text-base md:text-lg text-[#1F2927]">
                   {t("bhm.productions.blackTie.tickets")} <br></br>
                   {/* {t("bhm.productions.blackTie.preOrder")} */}
-                  <a
-                    href="https://docs.google.com/forms/d/e/1FAIpQLScb2mvIImx3O1607rBjv8S0jye2VdpTu0G9rbJESKGNCmNU3A/viewform"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center rounded-lg bg-[#2D4F5B] px-6 py-3 text-base font-semibold text-white transition hover:bg-[#1F3A43]"
-                  >
-                    {t("bhm.productions.nominate.rsvp")}
-                  </a>
                 </p>
               </div>
             </article>

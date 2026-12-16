@@ -196,7 +196,7 @@ const resources = {
             title: "Nominate an EarthAngel",
             deadline: "Deadline: December 15, 2026",
             cta: "Nominate Now",
-            rsvp: "Reserve a spot",
+            rsvp: "You can reserve your spot early",
           },
           exhibition: {
             imageAlt: "Say It Loud Black History Month 2027 programme poster",
@@ -208,7 +208,7 @@ const resources = {
             title: "Say It Loud: Black Tie",
             details:
               "FEBRUARY 27, 2027 • Taiteen Talo Main Hall (Nunnankatu 4, 20700, Turku, Finland)",
-            tickets: "Tickets at the Door",
+            tickets: "Or get your ticket at the door",
             preOrder: "Pre-Order: coming soon",
           },
         },
@@ -512,7 +512,7 @@ const resources = {
             title: "Ehdota EarthAngelia",
             deadline: "Määräaika: 15.12.2026",
             cta: "Tee ehdotus nyt",
-            rsvp: "varaa paikka",
+            rsvp: "Voit varata paikkasi etukäteen.",
           },
           exhibition: {
             imageAlt: "Say It Loud Black History Month 2027 -ohjelman juliste",
@@ -524,7 +524,7 @@ const resources = {
             title: "Say It Loud: Black Tie",
             details:
               "27.2.2027 • Taiteen talon pääsali (Nunnankatu 4, 20700 Turku, Suomi)",
-            tickets: "Liput ovelta",
+            tickets: "Tai voit ostaa lipun ovelta.",
             preOrder: "Ennakkomyynti: tulossa pian",
           },
         },
