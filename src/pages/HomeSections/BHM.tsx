@@ -14,8 +14,8 @@ import CityOfTurku from "../../assets/Partner 6.png";
 import TaiteenTalo from "../../assets/Partner 4.png";
 import Moniheli from "../../assets/moniheli logo.png";
 
-const NOMINATION_FORM_URL =
-  "https://docs.google.com/forms/d/e/1FAIpQLSehGX_879V9bpGH38lYKMKnmuJOP-kfxRFwR0bsdEYRf5z-4Q/viewform";
+// const NOMINATION_FORM_URL =
+//   "https://docs.google.com/forms/d/e/1FAIpQLSehGX_879V9bpGH38lYKMKnmuJOP-kfxRFwR0bsdEYRf5z-4Q/viewform";
 
 const VOLUNTEER_FORM_URL =
   "https://docs.google.com/forms/d/1HJtXETgfSnuBKqaeVjC7-RcCtuLnGmU8Ve5B12qJVS4/viewform";
