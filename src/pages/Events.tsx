@@ -35,6 +35,7 @@ const EVENT_2027 = [
     location: LIBRARY_STUDIO,
     description:
       "Join us for the opening day of Say It Loud Black History Month 2027, in celebration of Men in Turku. The day marks the official opening of the Say Their Names exhibition and highlights Sami National Day, with a drumming performance, acts from Sami, Roma, African, Nordic, Arab, Asian, and American communities, a snack buffet, and an open audience Q and A.",
+    link: "https://forms.gle/zJoqJdhXkC2ySjSaA",
     type: "seminar",
   },
   {
@@ -46,6 +47,7 @@ const EVENT_2027 = [
     location: LIBRARY_STUDIO,
     description:
       "An educational community discussion for teachers and students on Black History: why now, and why Finland? Come to learn, ask questions, and share your perspective in an open conversation at the Turku Main Library studio.",
+    link: "https://forms.gle/zJoqJdhXkC2ySjSaA",
     type: "workshop",
   },
   {
@@ -57,6 +59,7 @@ const EVENT_2027 = [
     location: LIBRARY_STUDIO,
     description:
       "Get together to network, meet new friends, and celebrate music at this Valentine's Day celebration with Open Night revisited. The 2026 performers will be there to make your day complete, and snacks will be served.",
+    link: "https://forms.gle/zJoqJdhXkC2ySjSaA",
     type: "performance",
   },
   {
@@ -68,6 +71,7 @@ const EVENT_2027 = [
     location: LIBRARY_STUDIO,
     description:
       "A community town hall on immigration in Finland, looking at the pros and cons. Share what's on your mind and hear what others in the community have to say in an open discussion.",
+    link: "https://forms.gle/zJoqJdhXkC2ySjSaA",
     type: "workshop",
   },
   {
@@ -79,6 +83,7 @@ const EVENT_2027 = [
     location: LIBRARY_STUDIO,
     description:
       "Come share an entertaining movie with the community and, at the same time, enlighten yourself with new awakening thoughts. A relaxed afternoon to watch, reflect, and connect.",
+    link: "https://forms.gle/zJoqJdhXkC2ySjSaA",
     type: "movie",
   },
   {

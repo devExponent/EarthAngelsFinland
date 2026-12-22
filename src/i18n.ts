@@ -191,13 +191,15 @@ const resources = {
         },
         productions: {
           title: "Current and Upcoming 2027 Productions",
+
           nominate: {
             imageAlt: "Hands holding the earth, nominate an EarthAngel",
             title: "Nominate an EarthAngel",
             deadline: "Deadline: December 15, 2026",
             cta: "Nominate Now",
-            rsvp: "You can reserve your spot early",
+            closed: "Nominations closed",
           },
+
           exhibition: {
             imageAlt: "Say It Loud Black History Month 2027 programme poster",
             title: "Exhibition and Feb Programme",
@@ -208,8 +210,9 @@ const resources = {
             title: "Say It Loud: Black Tie",
             details:
               "FEBRUARY 27, 2027 • Taiteen Talo Main Hall (Nunnankatu 4, 20700, Turku, Finland)",
-            tickets: "Or get your ticket at the door",
-            preOrder: "Pre-Order: coming soon",
+            earlyBird: "Discounted early-bird tickets available!",
+            getTickets: "Get tickets here!",
+            doorPrice: "Tickets at front door: € 60.00/pax.",
           },
         },
         volunteer: {
@@ -507,25 +510,29 @@ const resources = {
         },
         productions: {
           title: "Vuoden 2027 ajankohtaiset ja tulevat tuotannot",
+
           nominate: {
             imageAlt: "Kädet pitelevät maapalloa, ehdota EarthAngelia",
             title: "Ehdota EarthAngelia",
             deadline: "Määräaika: 15.12.2026",
             cta: "Tee ehdotus nyt",
-            rsvp: "Voit varata paikkasi etukäteen.",
+            closed: "Ehdotusaika on päättynyt",
           },
+
           exhibition: {
             imageAlt: "Say It Loud Black History Month 2027 -ohjelman juliste",
             title: "Näyttely ja helmikuun ohjelma",
             details: "Avautuu 6.2.2027 • Turun pääkirjasto",
             cta: "Katso koko aikataulu",
           },
+
           blackTie: {
             title: "Say It Loud: Black Tie",
             details:
               "27.2.2027 • Taiteen talon pääsali (Nunnankatu 4, 20700 Turku, Suomi)",
-            tickets: "Tai voit ostaa lipun ovelta.",
-            preOrder: "Ennakkomyynti: tulossa pian",
+            earlyBird: "Alennettuja ennakkolippuja saatavilla!",
+            getTickets: "Osta liput täältä!",
+            doorPrice: "Liput ovelta: 60,00 €/hlö.",
           },
         },
         volunteer: {
